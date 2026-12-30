@@ -1,0 +1,472 @@
+
+.filings-page {
+  width: 100%;
+  padding: 28px;
+  color: #172033;
+}
+
+.filings-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.filings-eyebrow {
+  display: block;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  margin-bottom: 8px;
+}
+
+.filings-heading h1 {
+  font-size: 29px;
+  margin: 0 0 8px;
+}
+
+.filings-heading p,
+.filings-expectations > div > p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+.filings-total-badge {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 13px 20px;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 10px;
+  color: #c2410c;
+}
+
+.filings-total-badge span {
+  font-size: 11px;
+}
+
+.filings-total-badge strong {
+  font-size: 22px;
+}
+
+.filings-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.filings-stat-card {
+  padding: 20px;
+  background: white;
+  border: 1px solid #e5eaf1;
+  border-radius: 12px;
+}
+
+.filings-stat-card > span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.filings-stat-card h2 {
+  margin: 12px 0 7px;
+  font-size: 26px;
+}
+
+.filings-stat-card small {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.filed-number {
+  color: #16a34a;
+}
+
+.unverified-number {
+  color: #d97706;
+}
+
+.draft-number {
+  color: #64748b;
+}
+
+.filings-table-panel {
+  background: white;
+  border: 1px solid #e5eaf1;
+  border-radius: 13px;
+  padding: 22px;
+  margin-bottom: 25px;
+}
+
+.filings-table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.filings-table-heading h2,
+.filings-expectations h2 {
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+.filings-table-heading p {
+  color: #94a3b8;
+  font-size: 12px;
+  margin: 0;
+}
+
+.filings-duplicate-info {
+  background: #fff7ed;
+  color: #c2410c;
+  padding: 8px 12px;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.filings-controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.filings-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #dbe3ee;
+  border-radius: 8px;
+  padding: 0 12px;
+}
+
+.filings-search span {
+  color: #94a3b8;
+  font-size: 22px;
+}
+
+.filings-search input {
+  width: 100%;
+  min-width: 0;
+  height: 42px;
+  border: none;
+  outline: none;
+  color: #172033;
+  background: transparent;
+  font-size: 12px;
+}
+
+.filings-controls select {
+  min-width: 145px;
+  padding: 0 12px;
+  border: 1px solid #dbe3ee;
+  border-radius: 8px;
+  background: white;
+  color: #334155;
+  font-size: 12px;
+  outline: none;
+}
+
+.filings-clear-button {
+  padding: 0 15px;
+  border: 1px solid #fed7aa;
+  background: #fff7ed;
+  color: #c2410c;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.filings-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.filings-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.filings-table th {
+  padding: 14px 12px;
+  color: #64748b;
+  background: #f8fafc;
+  font-size: 10px;
+  letter-spacing: 0.6px;
+  font-weight: 800;
+}
+
+.filings-table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #eef2f6;
+  font-size: 12px;
+  color: #475569;
+}
+
+.filings-table td strong {
+  color: #172033;
+}
+
+.filings-table tbody tr:hover {
+  background: #fafcff;
+}
+
+.filings-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.filings-status.filed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.filings-status.unverified {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.filings-status.draft {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+.filings-duplicate {
+  color: #dc2626;
+  font-weight: 700;
+  font-size: 11px;
+}
+
+.filings-original {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.filings-view-button {
+  background: transparent;
+  border: 1px solid #fed7aa;
+  color: #c2410c;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.filings-view-button:hover {
+  background: #fff7ed;
+}
+
+.filings-empty {
+  text-align: center;
+  padding: 35px !important;
+  color: #94a3b8 !important;
+}
+
+.filings-expectations {
+  background: white;
+  border: 1px solid #e5eaf1;
+  border-radius: 13px;
+  padding: 22px;
+}
+
+.filings-expectation-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 17px;
+  margin-top: 18px;
+  border: 1px solid #e5eaf1;
+  border-radius: 9px;
+  background: #f8fafc;
+}
+
+.filings-expectation-item > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.filings-expectation-item strong {
+  font-size: 13px;
+}
+
+.filings-expectation-item > div span {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.filings-missing-status {
+  color: #b45309;
+  background: #fef3c7;
+  padding: 7px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.filings-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.55);
+}
+
+.filings-modal {
+  width: 100%;
+  max-width: 570px;
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 25px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.filings-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.filings-modal-header h2 {
+  margin: 0;
+  font-size: 23px;
+}
+
+.filings-close-button {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 7px;
+  background: #f1f5f9;
+  cursor: pointer;
+}
+
+.filings-modal-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.filings-modal-details > div {
+  padding: 13px;
+  border: 1px solid #e5eaf1;
+  border-radius: 8px;
+  min-width: 0;
+}
+
+.filings-modal-details span,
+.filings-event-box > span {
+  display: block;
+  color: #64748b;
+  font-size: 11px;
+  margin-bottom: 7px;
+}
+
+.filings-modal-details strong {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.filings-event-box {
+  padding: 15px;
+  margin-top: 18px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.filings-event-box p {
+  margin: 0;
+  color: #334155;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.filings-modal-done {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 8px;
+  background: #f97316;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .filings-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .filings-page {
+    padding: 16px;
+  }
+
+  .filings-heading {
+    align-items: flex-start;
+  }
+
+  .filings-heading h1 {
+    font-size: 24px;
+  }
+
+  .filings-controls {
+    flex-direction: column;
+  }
+
+  .filings-search {
+    flex: auto;
+  }
+
+  .filings-controls select,
+  .filings-clear-button {
+    height: 42px;
+  }
+
+  .filings-table-panel {
+    padding: 15px;
+  }
+
+  .filings-table-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .filings-modal {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 400px) {
+  .filings-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .filings-modal-details {
+    grid-template-columns: 1fr;
+  }
+}

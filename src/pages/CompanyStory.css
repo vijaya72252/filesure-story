@@ -1,0 +1,427 @@
+
+.story-page {
+  width: 100%;
+  padding: 28px;
+  color: #172033;
+}
+
+.story-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.story-eyebrow {
+  display: block;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  margin-bottom: 9px;
+}
+
+.story-heading h1 {
+  font-size: 29px;
+  margin: 0 0 8px;
+  font-weight: 750;
+}
+
+.story-heading p,
+.story-section-heading p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+.story-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff7ed;
+  color: #c2410c;
+  border: 1px solid #fed7aa;
+  padding: 10px 15px;
+  border-radius: 25px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.story-dot {
+  width: 8px;
+  height: 8px;
+  background: #f97316;
+  border-radius: 50%;
+}
+
+.story-company-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  background: white;
+  padding: 25px;
+  border: 1px solid #e5eaf1;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.03);
+  margin-bottom: 20px;
+}
+
+.story-company-icon {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff0df;
+  color: #e87520;
+  font-size: 29px;
+  font-weight: 800;
+  border-radius: 14px;
+}
+
+.story-company-info {
+  min-width: 0;
+}
+
+.story-company-info h2 {
+  font-size: 21px;
+  margin: 2px 0 9px;
+}
+
+.story-company-info p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 17px;
+}
+
+.story-company-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+}
+
+.story-company-meta span {
+  font-size: 12px;
+  color: #475569;
+  overflow-wrap: anywhere;
+}
+
+.story-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.story-stat-card {
+  background: white;
+  border: 1px solid #e5eaf1;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.story-stat-card span {
+  display: block;
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+.story-stat-card h3 {
+  font-size: 18px;
+  margin: 0 0 8px;
+  color: #172033;
+  overflow-wrap: anywhere;
+}
+
+.story-stat-card small {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.story-timeline-section {
+  background: white;
+  border: 1px solid #e5eaf1;
+  border-radius: 14px;
+  padding: 25px;
+}
+
+.story-section-heading {
+  margin-bottom: 25px;
+}
+
+.story-section-heading h2 {
+  font-size: 22px;
+  margin: 0 0 8px;
+}
+
+.story-timeline {
+  display: flex;
+  align-items: flex-start;
+  overflow-x: auto;
+  gap: 0;
+  padding: 8px 4px 22px;
+  margin-bottom: 20px;
+}
+
+.story-timeline-item {
+  position: relative;
+  min-width: 105px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #64748b;
+  padding: 0 5px;
+}
+
+.story-timeline-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  width: calc(100% - 34px);
+  background: #dbe3ee;
+  left: calc(50% + 17px);
+  top: 15px;
+}
+
+.story-timeline-item.active::after {
+  background: #f59e0b;
+}
+
+.story-timeline-circle {
+  width: 32px;
+  height: 32px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf2f7;
+  color: #475569;
+  border: 2px solid #dbe3ee;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.story-timeline-item.active .story-timeline-circle {
+  background: #f97316;
+  color: white;
+  border-color: #f97316;
+  box-shadow: 0 0 0 5px #ffedd5;
+}
+
+.story-timeline-year {
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.story-timeline-label {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.story-timeline-item.active .story-timeline-year {
+  color: #ea580c;
+}
+
+.story-milestone-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 23px;
+}
+
+.story-milestone-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.story-milestone-top h2 {
+  font-size: 25px;
+  margin: 0;
+}
+
+.story-file-status {
+  background: #dcfce7;
+  color: #15803d;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.story-milestone-card > h3 {
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 0 0 22px;
+  color: #334155;
+}
+
+.story-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.story-detail-grid > div {
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 14px;
+  border-radius: 9px;
+  min-width: 0;
+}
+
+.story-detail-grid span,
+.story-financial-values span {
+  display: block;
+  font-size: 11px;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.story-detail-grid strong {
+  display: block;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.story-financial-box {
+  margin-top: 20px;
+  background: white;
+  padding: 17px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+.story-financial-box h4 {
+  margin: 0 0 16px;
+  font-size: 14px;
+}
+
+.story-financial-values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 35px;
+}
+
+.story-financial-values strong {
+  font-size: 19px;
+}
+
+.story-profit {
+  color: #15803d;
+}
+
+.story-loss {
+  color: #dc2626;
+}
+
+.story-timeline-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.story-timeline-actions button {
+  border: 1px solid #dbe3ee;
+  background: white;
+  color: #334155;
+  border-radius: 8px;
+  padding: 9px 16px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.story-timeline-actions button:hover:not(:disabled) {
+  background: #fff7ed;
+  border-color: #fdba74;
+  color: #c2410c;
+}
+
+.story-timeline-actions button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.story-timeline-actions > span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.story-disclaimer {
+  color: #94a3b8;
+  font-size: 11px;
+  line-height: 1.6;
+  margin-top: 18px;
+}
+
+@media (max-width: 900px) {
+  .story-detail-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .story-page {
+    padding: 16px;
+  }
+
+  .story-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .story-heading h1 {
+    font-size: 24px;
+  }
+
+  .story-company-card {
+    padding: 18px;
+    flex-direction: column;
+  }
+
+  .story-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .story-timeline-section {
+    padding: 16px;
+  }
+
+  .story-timeline-item {
+    min-width: 95px;
+  }
+
+  .story-milestone-card {
+    padding: 15px;
+  }
+
+  .story-detail-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .story-financial-values {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 380px) {
+  .story-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}

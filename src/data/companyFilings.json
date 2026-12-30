@@ -1,0 +1,178 @@
+
+{
+  "company": {
+    "cin": "U28999MH2019PTC123456",
+    "name": "Aarohan Precision Components Private Limited",
+    "shortName": "Aarohan Precision",
+    "industry": "Precision Manufacturing",
+    "headquarters": "Pune, Maharashtra, India",
+    "incorporationDate": "2019-03-15",
+    "currency": "INR",
+    "unit": "Crores",
+    "description": "Manufacturer of precision automotive and industrial components."
+  },
+
+  "filings": [
+    {
+      "filingId": "FIL-001",
+      "formType": "AOC-4",
+      "filingDate": "2020-09-15",
+      "financialYear": "2019-20",
+      "status": "FILED",
+      "srn": "AA100001",
+      "event": "Company begins its first financial reporting period.",
+      "financials": {
+        "revenue": 2.5,
+        "profit": 0.2
+      }
+    },
+    {
+      "filingId": "FIL-002",
+      "formType": "AOC-4",
+      "filingDate": "2021-09-20",
+      "financialYear": "2020-21",
+      "status": "FILED",
+      "srn": "AA100002",
+      "event": "Company begins commercial manufacturing operations.",
+      "financials": {
+        "revenue": 4.0,
+        "profit": 0.35
+      }
+    },
+    {
+      "filingId": "FIL-003",
+      "formType": "AOC-4",
+      "filingDate": "2022-09-18",
+      "financialYear": "2021-22",
+      "status": "FILED",
+      "srn": "AA100003",
+      "event": "New manufacturing equipment is purchased.",
+      "financials": {
+        "revenue": 6.8,
+        "profit": 0.65
+      }
+    },
+    {
+      "filingId": "FIL-004",
+      "formType": "AOC-4",
+      "filingDate": "2023-09-22",
+      "financialYear": "2022-23",
+      "status": "FILED",
+      "srn": "AA100004",
+      "event": "Company expands its customer base.",
+      "financials": {
+        "revenue": 11.5,
+        "profit": 1.1
+      }
+    },
+    {
+      "filingId": "FIL-005",
+      "formType": "AOC-4",
+      "filingDate": "2024-09-19",
+      "financialYear": "2023-24",
+      "status": "FILED",
+      "srn": "AA100005",
+      "event": "Operating expenses increase and the company reports a loss.",
+      "financials": {
+        "revenue": 10.2,
+        "profit": -0.4
+      }
+    },
+    {
+      "filingId": "FIL-006",
+      "formType": "AOC-4",
+      "filingDate": "2025-09-21",
+      "financialYear": "2024-25",
+      "status": "FILED",
+      "srn": "AA100006",
+      "event": "Company invests in production capacity and expands operations.",
+      "financials": {
+        "revenue": 16.8,
+        "profit": 1.5
+      }
+    },
+    {
+      "filingId": "FIL-007",
+      "formType": "AOC-4",
+      "filingDate": "2026-09-20",
+      "financialYear": "2025-26",
+      "status": "FILED",
+      "srn": "AA100007",
+      "event": "Company reports improved revenue and profitability.",
+      "financials": {
+        "revenue": 24.5,
+        "profit": 2.8
+      }
+    },
+
+    {
+      "filingId": "FIL-004",
+      "formType": "AOC-4",
+      "filingDate": "2023-09-22",
+      "financialYear": "2022-23",
+      "status": "FILED",
+      "srn": "AA100004",
+      "event": "Duplicate copy of the original filing.",
+      "financials": {
+        "revenue": 11.5,
+        "profit": 1.1
+      }
+    },
+
+    {
+      "filingId": "FIL-008",
+      "formType": "MGT-7",
+      "filingDate": "2024-02-30",
+      "financialYear": "2022-23",
+      "status": "FILED",
+      "srn": null,
+      "event": "Annual return record with incomplete filing information.",
+      "financials": null
+    },
+
+    {
+      "filingId": "FIL-009",
+      "formType": "SUPPLEMENTARY_FINANCIAL_NOTE",
+      "filingDate": "2025-10-10",
+      "financialYear": "2024-25",
+      "status": "UNVERIFIED",
+      "srn": "AA100009",
+      "event": "Supplementary financial information requiring verification.",
+      "financials": {
+        "revenue": 5.0,
+        "profit": 6.2
+      }
+    },
+
+    {
+      "filingId": "FIL-010",
+      "formType": "SUPPLEMENTARY_FINANCIAL_NOTE",
+      "filingDate": "2026-10-10",
+      "financialYear": "2025-26",
+      "status": "DRAFT",
+      "srn": "AA100010",
+      "event": "Incomplete supplementary financial record.",
+      "financials": {
+        "revenue": "unknown",
+        "profit": null
+      }
+    }
+  ],
+  
+  "filingExpectations": [
+  {
+    "financialYear": "2025-26",
+    "expectedFormType": "MGT-7",
+    "status": "NOT_FOUND"
+  }
+],
+
+  "dataMetadata": {
+    "datasetVersion": "1.0.0",
+    "isFictional": true,
+    "sourceDescription": "Synthetic MCA-style company filing records created for the FileSure demonstration.",
+    "financialUnit": "INR Crores",
+    "unusualRevenueChangeThreshold": 40
+  }
+}
+
