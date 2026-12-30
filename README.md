@@ -1,139 +1,84 @@
-# FileSure – A Company's Story
+# FileSure – Company Filing Intelligence Dashboard
 
-## Project Overview
+## Live Demo
 
-FileSure is a company filing analysis dashboard that presents a fictional company's filing history, financial performance, and data quality information in an interactive and easy-to-understand format.
+🚀 https://filesure-story-gamma.vercel.app/
 
-The project demonstrates how company filing records can be transformed into meaningful insights through data validation, financial visualization, and an interactive timeline.
+## About the Project
 
-## Company Used
+FileSure is a company filing intelligence dashboard developed using React.js. It provides a structured interface to explore company information, financial details, filing records, and data quality.
 
-**Aarohan Precision Components Private Limited**
-
-- Industry: Precision Manufacturing
-- Headquarters: Pune, Maharashtra, India
-- Incorporation Date: 15 March 2019
-- Currency: INR
-- Financial Unit: Crores
-
-*Note: All company and filing information used in this project is fictional and created for demonstration purposes.*
+The application helps users understand company information through an organized and user-friendly dashboard.
 
 ## Features
 
-### 1. Overview Dashboard
-- Displays important company metrics.
-- Shows latest revenue and profit information.
-- Provides a summary of filing records and data issues.
+- **Overview:** Displays company profile and key dashboard information.
+- **Company Story:** Presents company background and details.
+- **Financials:** Provides financial information.
+- **Data Quality:** Identifies and displays data validation issues.
+- **Filings:** Displays company filing records.
+- **Interactive Dashboard:** Provides simple navigation between sections.
 
-### 2. Company Story
-- Interactive company timeline.
-- Displays important business milestones.
-- Shows the company's growth and financial journey.
+## Technologies Used
 
-### 3. Financials
-- Displays annual revenue and profit/loss information.
-- Visualizes financial performance across financial years.
-
-### 4. Data Quality
-- Identifies duplicate filing records.
-- Detects missing information.
-- Highlights financial warnings.
-- Provides issue categories and filtering.
-
-### 5. Filing Explorer
-- Displays company filing records.
-- Supports search and status filtering.
-- Identifies duplicate filing IDs.
-- Shows filing details.
-- Highlights expected filings that were not found.
-
-## Technology Stack
-
-- React
-- Vite
+- React.js
 - JavaScript
-- CSS
-- JSON
-- Lucide React
-
-## Project Structure
-
-```text
-filesure-story/
-├── public/
-├── src/
-│   ├── data/
-│   │   └── companyFilings.json
-│   ├── pages/
-│   │   ├── CompanyStory.jsx
-│   │   ├── CompanyStory.css
-│   │   ├── Financials.jsx
-│   │   ├── Financials.css
-│   │   ├── DataQuality.jsx
-│   │   ├── DataQuality.css
-│   │   ├── Filings.jsx
-│   │   └── Filings.css
-│   ├── utils/
-│   │   └── validation.js
-│   ├── App.jsx
-│   ├── App.css
-│   ├── index.css
-│   └── main.jsx
-├── index.html
-├── package.json
-└── README.md
-```
+- HTML5
+- CSS3
+- Vite
+- Git and GitHub
+- Vercel
 
 ## Installation and Setup
 
-### Prerequisites
-- Node.js
-- npm
-- Visual Studio Code
-
-### Steps
-
-1. Clone the repository:
+### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/vijaya72252/filesure-story.git
 ```
 
-2. Navigate to the project folder:
+### Step 2: Open the project folder
 
 ```bash
 cd filesure-story
 ```
 
-3. Install dependencies:
+### Step 3: Install dependencies
 
 ```bash
 npm install
 ```
 
-4. Start the development server:
+### Step 4: Start the development server
 
 ```bash
 npm run dev
 ```
 
-5. Open the local URL displayed in the terminal.
+### Step 5: Build the application
 
-## Data Quality Checks
+```bash
+npm run build
+```
 
-The application uses fictional company filing records to demonstrate checks for:
+## Deployment
 
-- Duplicate filing IDs.
-- Missing filing information.
-- Invalid filing dates.
-- Unverified records.
-- Financial data warnings.
-- Missing expected filings.
+The application is deployed using Vercel and connected to GitHub.
 
-## Purpose
+**Live Website:** https://filesure-story-gamma.vercel.app/
 
-This project demonstrates frontend development, structured JSON data handling, data validation, financial data presentation, and interactive dashboard development using React.
+## GitHub Repository
 
-## Disclaimer
+https://github.com/vijaya72252/filesure-story
 
-This is an educational demonstration project. The company and filing records are synthetic and are not official government records.
+## Developer
+
+**S. Vijayalakshmi**
+
+B.Tech – Computer Science and Engineering
+
+Madanapalle Institute of Technology & Science
+
+---
+
+**FileSure – Making Company Filing Information Easier to Explore.**
